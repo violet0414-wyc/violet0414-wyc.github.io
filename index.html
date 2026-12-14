@@ -292,9 +292,18 @@ animation:gr .8s steps(3) infinite}
 .vwrap:focus-visible{outline:2px solid var(--red-l);outline-offset:5px}
 @media(max-width:700px){.works,.works--reel{grid-template-columns:1fr}.wk--featured{display:block}.wk--featured .wk__m{margin-top:1.2rem}}
 
-.experiments{display:flex;align-items:baseline;flex-wrap:wrap;gap:.8rem 2rem;border-top:1px solid #ffffff29;margin-top:2.5rem;padding-top:1.4rem;font-size:.9rem;line-height:1.7;color:#d1c9bd;scroll-margin-top:100px}
-.experiments b{color:var(--red-l)}.experiments a:hover{text-decoration:underline}
-@media(max-width:720px){.experiments{flex-direction:column;gap:.45rem}}
+#ai{scroll-margin-top:48px;color:var(--bone)}
+#ai .works{margin-top:2.2rem}
+#ai .wk__role{font-size:.82rem}#ai .wk__t{line-height:1.5}
+#ai .wk__d{line-height:1.85;font-size:.94rem}
+#ai .wk__m a,#ai .status{color:var(--red-l);font-size:.85rem;display:inline-block;margin-top:.75rem}
+.ai-frames{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr;gap:5px;aspect-ratio:1.54}
+.ai-frames button{min-height:0;min-width:0;border:0;background:none;padding:0;overflow:hidden;cursor:zoom-in;border-radius:5px}
+.ai-frames button:first-child{grid-column:1/3}
+.ai-frames img{width:100%;height:100%;display:block;object-fit:cover}
+#aiZoom{position:fixed;inset:0;margin:auto;border:0;background:#14110e;color:white;padding:0;max-width:94vw}
+#aiZoom::backdrop{background:#080705ed}#aiZoom img{display:block;max-width:94vw;max-height:80vh}#aiZoom button{position:absolute;right:8px;top:8px;border:0;border-radius:50%;background:#111c;color:white;width:40px;height:40px;font-size:26px;cursor:pointer}
+#ai .vwrap{aspect-ratio:1.54}#ai .vwrap[data-on] .play{display:none}
 </style>
 </head>
 <body>
@@ -323,6 +332,7 @@ animation:gr .8s steps(3) infinite}
       <li><a href="#about" data-en="About" data-c="lnk">关于</a></li>
       <li><a href="#works" data-en="Editing" data-c="lnk">剪辑</a></li>
       <li><a href="#reel" data-en="Filmmaking" data-c="lnk">影像</a></li>
+      <li><a href="#ai" data-en="AI Shorts" data-c="lnk">AI 短片</a></li>
       <li><a href="#contact" data-en="Contact" data-c="lnk">联系</a></li>
     </ul>
     <button class="btnlang" id="lang">EN</button>
@@ -409,18 +419,41 @@ animation:gr .8s steps(3) infinite}
     <h2 class="h-sec rv" style="color:#fff" data-en="From story to set, from observation to image.">从故事到现场，让想法成为影像。</h2>
     <p class="lede rv" data-en="Documentary, short film and campus storytelling — individual responsibilities are credited on each project.">纪录、剧情与校园叙事——在不同创作现场承担策划、摄影、音乐或剧组协作，让想法经得起执行。</p>
     <div class="works works--reel" id="reelGrid"></div>
-    <aside id="ai" class="experiments">
-      <b data-en="AI studies">AI 短片练习</b>
-      <a href="https://www.bilibili.com/video/BV1fJv6BeEXS/" target="_blank" rel="noopener" data-c="lnk" data-en="Reborn as a Freshman · Interactive short ↗">《重生之大一新生》 · 互动短片 ↗</a>
-      <span id="lastmeeting" data-en="The Last Time · Animation in progress">《最后一面》 · 动画短片（制作中）</span>
-    </aside>
+
   </div>
 </section>
 
-<!-- ================= SC.05 观影档案 ================= -->
-<section class="band glass-l diary" data-sc="SC.05">
+<section class="band glass" id="ai" data-sc="SC.05">
   <div class="wrap">
-    <div class="eyebrow rv" style="justify-content:center">SC.05 — 观影档案 / Film Diary</div>
+    <div class="eyebrow">03 / AI 影像 · AI Filmmaking</div>
+    <h2 class="h-sec" style="color:#fff" data-en="AI short films">AI 短片</h2>
+    <div class="works">
+      <article>
+        <div id="aiPlayer" class="vwrap facade" role="button" aria-label="播放重生之大一新生" tabindex="0" data-bv="BV1fJv6BeEXS"><img class="ok" src="重生_封面.jpg" alt="大一新生在宿舍书桌前，闹钟指向六点"><span class="play"></span></div>
+        <div class="wk__m">
+          <div class="wk__role" data-en="2025 · Interactive film · Director / Writer / Editor">2025 · 互动短片 · 导演 / 编剧 / 剪辑</div>
+          <h3 class="wk__t" data-en="Reborn as a Freshman">重生之大一新生：系统没教我的最优解</h3>
+          <p class="wk__d" data-en="If you could start university again, would you make the same choices? The viewer decides where the story goes.">如果能重过一次大一，你会做出一样的选择吗？观众替主人公做决定，每一次选择都可能把故事带向不同的结局。</p>
+          <a href="https://www.bilibili.com/video/BV1fJv6BeEXS/" target="_blank" rel="noopener" data-en="Explore the branches on Bilibili ↗">在 B 站体验互动剧情 ↗</a>
+        </div>
+      </article>
+      <article id="lastmeeting">
+        <div class="ai-frames"><button type="button" aria-label="放大剧照 1"><img src="shot10.1.png" alt="校门口相遇的两人"></button><button type="button" aria-label="放大剧照 2"><img src="shot11.3.png" alt="逆光中回望的女孩"></button><button type="button" aria-label="放大剧照 3"><img src="shot13.8.png" alt="俯拍校园里的人群"></button></div>
+        <div class="wk__m">
+          <div class="wk__role" data-en="2026 · Animation · Director / Writer">2026 · 动画短片 · 导演 / 编剧</div>
+          <h3 class="wk__t" data-en="The Last Time · In production">最后一面 · 制作中</h3>
+          <p class="wk__d" data-en="A farewell at the school gate. The camera pulls back from two faces until the pair disappears into the crowd.">一场告别，从校门口的对视切到散去的人群。用景别的变化，让两个人的故事慢慢退出画面。</p>
+          <span class="status" data-en="Select a still to enlarge">点击剧照放大查看</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<dialog id="aiZoom"><img alt=""><button type="button" aria-label="关闭">×</button></dialog>
+<!-- ================= SC.06 观影档案 ================= -->
+<section class="band glass-l diary" data-sc="SC.06">
+  <div class="wrap">
+    <div class="eyebrow rv" style="justify-content:center">SC.06 — 观影档案 / Film Diary</div>
     <div class="num rv" id="counter" data-target="1060">0</div>
     <div class="lb rv" data-en="films watched · a coordinate system of taste">部观影 · 一套审美坐标系</div>
     <p class="cp rv" data-en="Cinema, indie, documentary — every film watched is training for the eye and the hand.">院线、独立、纪录片……每一部看过的电影，都是一次对眼睛和手的训练。</p>
@@ -580,6 +613,14 @@ function cardHTML(w){
 }
 $('#worksGrid').innerHTML = POST_WORKS.map(cardHTML).join('');
 $('#reelGrid').innerHTML  = FILM_WORKS.map(cardHTML).join('');
+const aiPlayer=$('#aiPlayer'),aiZoom=$('#aiZoom');
+aiPlayer.addEventListener('click',()=>{mount(aiPlayer);aiPlayer.querySelector('iframe').title='重生之大一新生';aiPlayer.removeAttribute('tabindex');aiPlayer.removeAttribute('role')});
+aiPlayer.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();aiPlayer.click()}});
+document.querySelectorAll('.ai-frames button').forEach(btn=>btn.addEventListener('click',()=>{
+  const shot=btn.querySelector('img'), view=aiZoom.querySelector('img');
+  view.src=shot.src; view.alt=shot.alt; aiZoom.showModal();
+}));
+aiZoom.addEventListener('click',()=>aiZoom.close());
 /* Each category keeps its own ordered projects and poster bindings. */
 $$('#worksGrid .vwrap').forEach((box,i)=>{ loadImg($('img',box), POST_WORKS[i].cover, box); box.addEventListener('click',()=>mount(box)); });
 $$('#reelGrid  .vwrap').forEach((box,i)=>{ loadImg($('img',box), FILM_WORKS[i].cover,  box); box.addEventListener('click',()=>mount(box)); });
