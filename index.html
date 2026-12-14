@@ -292,6 +292,9 @@ animation:gr .8s steps(3) infinite}
 .vwrap:focus-visible{outline:2px solid var(--red-l);outline-offset:5px}
 @media(max-width:700px){.works,.works--reel{grid-template-columns:1fr}.wk--featured{display:block}.wk--featured .wk__m{margin-top:1.2rem}}
 
+.experiments{display:flex;align-items:baseline;flex-wrap:wrap;gap:.8rem 2rem;border-top:1px solid #ffffff29;margin-top:2.5rem;padding-top:1.4rem;font-size:.9rem;line-height:1.7;color:#d1c9bd;scroll-margin-top:100px}
+.experiments b{color:var(--red-l)}.experiments a:hover{text-decoration:underline}
+@media(max-width:720px){.experiments{flex-direction:column;gap:.45rem}}
 </style>
 </head>
 <body>
@@ -306,7 +309,6 @@ animation:gr .8s steps(3) infinite}
 <div class="cur" id="cur"></div>
 <div class="cur-d" id="curd"></div>
 <div class="hud"><span class="rec"></span><b id="hudSc">SC.00</b><span id="hudTc">00:00:00:00</span></div>
-<div class="lbx" id="lbx"><img id="lbxImg" alt=""/></div>
 
 <nav class="nav" id="nav">
   <a class="brand" href="#top" data-c="lnk">
@@ -319,10 +321,8 @@ animation:gr .8s steps(3) infinite}
   <div class="nav__r">
     <ul class="nav__links">
       <li><a href="#about" data-en="About" data-c="lnk">关于</a></li>
-      <li><a href="#ai" data-en="AI Work" data-c="lnk">AI 作品</a></li>
-      <li><a href="#lastmeeting" data-en="The Last Time" data-c="lnk">最后一面</a></li>
-      <li><a href="#works" data-en="Works" data-c="lnk">影像</a></li>
-      <li><a href="#reel" data-en="Reel" data-c="lnk">剪辑</a></li>
+      <li><a href="#works" data-en="Editing" data-c="lnk">剪辑</a></li>
+      <li><a href="#reel" data-en="Filmmaking" data-c="lnk">影像</a></li>
       <li><a href="#contact" data-en="Contact" data-c="lnk">联系</a></li>
     </ul>
     <button class="btnlang" id="lang">EN</button>
@@ -354,7 +354,7 @@ animation:gr .8s steps(3) infinite}
     <div class="about__g">
       <div class="about__b rv">
         <div class="about__label" data-en="01 / Practice">01 / 创作实践</div>
-        <p data-en="A literature major (Film &amp; Animation Directing) at Zhejiang University. I run the full AI-drama pipeline alone — script, storyboard, image generation, editing, voicing — and work as an editor and cinematographer on and off campus, with previous internship experience in front-line production at Zhejiang Daily · Chao News video center.">浙江大学汉语言文学（影视与动漫编导方向）在读。我从剧本、分镜到生图、剪辑、配音，独立完成 AI 漫剧的全流程创作，也在校内外剧组担任剪辑、摄影，曾在浙江日报·潮新闻视频中心实习，参与一线内容制作。</p>
+        <p data-en="I study Chinese literature and film directing at Zhejiang University. I direct, shoot and edit alumni interviews and campus films, and previously interned at the Zhejiang Daily Chao News video center.">浙江大学汉语言文学（影视与动漫编导方向）在读。我在《校友生活样本计划》中担任导演、摄影和剪辑，也参与校园宣传片与纪录片制作，曾在浙江日报·潮新闻视频中心实习。</p>
         <div class="facts">
           <div class="fact"><span class="k">School</span><span class="v">浙江大学 · 汉语言文学（影视与动漫编导）</span></div>
           <div class="fact"><span class="k">Focus</span><span class="v">影视编导 · <em>AIGC 内容创作</em></span></div>
@@ -385,82 +385,42 @@ animation:gr .8s steps(3) infinite}
     <div class="eyebrow rv">SC.02 — 核心能力 / Skills</div>
     <h2 class="h-sec rv" style="color:#fff" data-en="From an idea to a finished film.">从一个念头，到一部成片。</h2>
     <div class="sk__g">
-      <div class="sk glow rv"><div class="n">01 / AIGC</div><h3 data-en="AI Creation">AI 创作</h3><p data-en="Full independent AI-drama pipeline: writing → storyboard → image gen → AI video → editing → voicing; fluent in mainstream image &amp; video tools and Suno, including prompt engineering, character-consistency control and AI-assisted BGM production."><b>AI 漫剧全流程独立制作</b>：编剧 → 分镜 → 生图 → AI 视频 → 剪辑 → 配音；熟练 ChatGPT / GPT Image、即梦、可灵、Suno 等主流工具，掌握提示词工程、角色一致性控制与 AI BGM 生成。</p><a class="skill-link" href="#ai" data-en="Explore selected work ↗" data-c="lnk">查看对应作品 ↗</a></div>
-      <div class="sk glow rv"><div class="n">02 / Post</div><h3 data-en="Post-production">影视后期</h3><p data-en="Premiere Pro · DaVinci Resolve · Photoshop · Lightroom; editing, color and graphic design end-to-end, driven by rhythm and emotion."><b>Premiere Pro · DaVinci Resolve · Photoshop · Lightroom</b>；视频剪辑、调色与平面设计全流程，擅长用节奏与情绪驱动剪辑。</p><a class="skill-link" href="#works" data-en="Explore selected work ↗" data-c="lnk">查看对应作品 ↗</a></div>
-      <div class="sk glow rv"><div class="n">03 / Filmmaking</div><h3 data-en="Filmmaking · Narrative">影像 · 叙事</h3><p data-en="Scriptwriting, story structure, cinematography and on-set collaboration; bringing narrative choices to finished images, informed by 1060+ films watched."><b>策划编剧 · 摄影 · 剧组协作</b>；从叙事构思到现场执行，以 1060+ 部观影积累连接审美判断与创作实践。</p><a class="skill-link" href="#reel" data-en="Explore selected work ↗" data-c="lnk">查看对应作品 ↗</a></div>
+      <div class="sk glow rv"><div class="n">01 / Post</div><h3 data-en="Post-production">影视后期</h3><p data-en="Premiere Pro · DaVinci Resolve · Photoshop · Lightroom; editing, color and graphic design end-to-end, driven by rhythm and emotion."><b>Premiere Pro · DaVinci Resolve · Photoshop · Lightroom</b>；视频剪辑、调色与平面设计全流程，擅长用节奏与情绪驱动剪辑。</p><a class="skill-link" href="#works" data-en="Explore selected work ↗" data-c="lnk">查看对应作品 ↗</a></div>
+      <div class="sk glow rv"><div class="n">02 / Filmmaking</div><h3 data-en="Filmmaking · Narrative">影像 · 叙事</h3><p data-en="Scriptwriting, story structure, cinematography and on-set collaboration; bringing narrative choices to finished images, informed by 1060+ films watched."><b>策划编剧 · 摄影 · 剧组协作</b>；从叙事构思到现场执行，以 1060+ 部观影积累连接审美判断与创作实践。</p><a class="skill-link" href="#reel" data-en="Explore selected work ↗" data-c="lnk">查看对应作品 ↗</a></div>
+      <div class="sk glow rv"><div class="n">03 / AIGC</div><h3 data-en="AI Creation">AI 创作</h3><p data-en="I use Suno for music sketches, and experiment with storyboards, character consistency and image-to-video animation.">用 Suno 为 TeamZJU 迎新片试作配乐，用即梦、可灵等工具练习分镜设计、角色一致性和图生视频。</p><a class="skill-link" href="#ai" data-en="Explore selected work ↗" data-c="lnk">查看短片练习 ↗</a></div>
     </div>
   </div>
 </section>
 
-<!-- ================= SC.03 AI 作品 ================= -->
-<section class="band glass-l ai" id="ai" data-sc="SC.03">
+<!-- ================= SC.03 精选影像 ================= -->
+<section class="band glass-l" id="works" data-sc="SC.03">
   <div class="wrap">
-    <div class="eyebrow rv">01 / AI 叙事 · AI Storytelling</div>
-    <h2 class="h-sec rv" data-en="Treating 'generation' as a new camera language.">把「生成」当成一种新的镜头语言。</h2>
-    <p class="lede rv" data-en="From script to finished film — running the full AIGC pipeline solo, exploring the edge of AI in interactive narrative and emotional expression.">从剧本到成片，独立跑通 AIGC 创作全流程——探索 AI 在互动叙事与情感表达上的边界。</p>
-    <div class="ai__g">
-      <div class="ai__t rv">
-        <span class="pill pill-red" data-en="AI interactive short · 2025">AI 互动视频短片 · 2025</span>
-        <h3 data-en="Reborn as a Freshman: The Optimal Path the System Never Taught">重生之大一新生：<br/>系统没教我的最优解</h3>
-        <div class="ai__role">导演 · 编剧 · 剪辑 / Director · Writer · Editor</div>
-        <p data-en="Ran the full flow from story and script to AIGC video generation solo, designing a multi-ending interactive structure; wrote real campus pain-points into branching, choosable plotlines.">独立完成从故事策划、剧本到 AIGC 视频生成的全流程，设计多结局互动叙事结构。以「大一新生信息差」为核心命题，把校园真实痛点写成可选择的分支剧情。</p>
-      </div>
-      <div class="rv">
-        <div class="vwrap facade glow" data-bv="BV1fJv6BeEXS" data-src="重生_封面.jpg" data-t="重生之大一新生">
-          <img alt="重生之大一新生"/><span class="play"></span>
-        </div>
-        <a class="bili" href="https://www.bilibili.com/video/BV1fJv6BeEXS/" target="_blank" rel="noopener" data-c="lnk">↗ 在 B站 观看</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 最后一面 ================= -->
-<section class="band glass feat" id="lastmeeting" data-sc="SC.03">
-  <div class="wrap">
-    <div class="feat__h">
-      <div class="rv">
-        <span class="pill pill-live" style="margin-bottom:1rem" data-en="In Production · 2026">制作中 · In Production · 2026</span>
-        <h2 class="feat__t">最后一面</h2>
-        <div class="feat__sub" data-en="AI original animated short · Director / Writer / Full pipeline">AI 原创动画短片 · 导演 / 编剧 / 全流程制作</div>
-      </div>
-      <p class="feat__log rv" data-en="An original animation about 'farewell.' From a single keyframe, rebuilding the light in memory with generative tools — I want to know whether AI can tell a story that needs tears.">一部关于「告别」的原创动画。从一帧关键帧开始，用生成式工具重建记忆里的光——我想知道，AI 能不能讲好一个需要眼泪的故事。</p>
-    </div>
-    <div class="stills rv" id="stills"></div>
-    <div class="pipe rv">
-      <div class="c"><div class="k">生图 / Image</div><div class="v">ChatGPT · GPT Image<small>Midjourney 辅助</small></div></div>
-      <div class="c"><div class="k">视频 / Video</div><div class="v">即梦 · 可灵<small>图生视频 · 首尾帧</small></div></div>
-      <div class="c"><div class="k">声音 / Sound</div><div class="v">配乐 · 配音<small>Score &amp; VO</small></div></div>
-      <div class="c"><div class="k">后期 / Post</div><div class="v">分镜合成 · 剪辑<small>Compositing &amp; Edit</small></div></div>
-    </div>
-    <a class="cta rv" href="https://space.bilibili.com/334158486" target="_blank" rel="noopener" data-en="Follow on Bilibili for the premiere ↗" data-c="lnk">关注 B站 · 等待上线 ↗</a>
-  </div>
-</section>
-
-<!-- ================= SC.04 精选影像 ================= -->
-<section class="band glass-l" id="works" data-sc="SC.04">
-  <div class="wrap">
-    <div class="eyebrow rv">02 / 剪辑与后期 · Editing &amp; Post</div>
+    <div class="eyebrow rv">01 / 剪辑与后期 · Editing &amp; Post</div>
     <h2 class="h-sec rv" data-en="Shaping emotion through rhythm, sound and color.">以节奏、声音与色彩，塑造情绪。</h2>
     <p class="lede rv" data-en="Promotional films, live events and film edits — decisions about pacing, music and color, carried through to the finished cut.">宣传片、现场影像与影视混剪——让剪辑的节奏、音乐的推进和色彩的情绪，落在每一部成片里。</p>
     <div class="works" id="worksGrid"></div>
   </div>
 </section>
 
-<!-- ================= SC.05 剪辑 / 混剪 ================= -->
-<section class="band glass" id="reel" data-sc="SC.05">
+<!-- ================= SC.04 剪辑 / 混剪 ================= -->
+<section class="band glass" id="reel" data-sc="SC.04">
   <div class="wrap">
-    <div class="eyebrow rv">03 / 影像创作 · Filmmaking</div>
+    <div class="eyebrow rv">02 / 影像创作 · Filmmaking</div>
     <h2 class="h-sec rv" style="color:#fff" data-en="From story to set, from observation to image.">从故事到现场，让想法成为影像。</h2>
     <p class="lede rv" data-en="Documentary, short film and campus storytelling — individual responsibilities are credited on each project.">纪录、剧情与校园叙事——在不同创作现场承担策划、摄影、音乐或剧组协作，让想法经得起执行。</p>
     <div class="works works--reel" id="reelGrid"></div>
+    <aside id="ai" class="experiments">
+      <b data-en="AI studies">AI 短片练习</b>
+      <a href="https://www.bilibili.com/video/BV1fJv6BeEXS/" target="_blank" rel="noopener" data-c="lnk" data-en="Reborn as a Freshman · Interactive short ↗">《重生之大一新生》 · 互动短片 ↗</a>
+      <span id="lastmeeting" data-en="The Last Time · Animation in progress">《最后一面》 · 动画短片（制作中）</span>
+    </aside>
   </div>
 </section>
 
-<!-- ================= SC.06 观影档案 ================= -->
-<section class="band glass-l diary" data-sc="SC.06">
+<!-- ================= SC.05 观影档案 ================= -->
+<section class="band glass-l diary" data-sc="SC.05">
   <div class="wrap">
-    <div class="eyebrow rv" style="justify-content:center">SC.06 — 观影档案 / Film Diary</div>
+    <div class="eyebrow rv" style="justify-content:center">SC.05 — 观影档案 / Film Diary</div>
     <div class="num rv" id="counter" data-target="1060">0</div>
     <div class="lb rv" data-en="films watched · a coordinate system of taste">部观影 · 一套审美坐标系</div>
     <p class="cp rv" data-en="Cinema, indie, documentary — every film watched is training for the eye and the hand.">院线、独立、纪录片……每一部看过的电影，都是一次对眼睛和手的训练。</p>
@@ -552,13 +512,7 @@ const ALUMNI = {
 };
 const FILM_WORKS = [ALUMNI, WORKS[0], WORKS[4], WORKS[5], WORKS[6], WORKS[3]];
 
-/* 《最后一面》关键帧 */
-const STILLS = [
-  { src:"shot10.1.png", t:"shot 10.1" },
-  { src:"shot11.3.png", t:"shot 11.3" },
-  { src:"shot13.8.png", t:"shot 13.8" },
-  { src:"参考图终.png",  t:"character ref" }
-];
+
 
 /* ================== 工具 ================== */
 const $  = (s,p=document)=>p.querySelector(s);
@@ -626,23 +580,10 @@ function cardHTML(w){
 }
 $('#worksGrid').innerHTML = POST_WORKS.map(cardHTML).join('');
 $('#reelGrid').innerHTML  = FILM_WORKS.map(cardHTML).join('');
-$('#stills').innerHTML    = STILLS.map(s=>'<div class="still" data-c="lnk"><img alt=""/><span class="t">'+s.t+'</span></div>').join('');
-
-/* 重生（AI 区那张，是写死在 HTML 里的） */
-const aiBox = $('.ai__g .vwrap');
-loadImg($('img',aiBox), aiBox.dataset.src, aiBox);
-aiBox.addEventListener('click', ()=>mount(aiBox));
 /* Each category keeps its own ordered projects and poster bindings. */
 $$('#worksGrid .vwrap').forEach((box,i)=>{ loadImg($('img',box), POST_WORKS[i].cover, box); box.addEventListener('click',()=>mount(box)); });
 $$('#reelGrid  .vwrap').forEach((box,i)=>{ loadImg($('img',box), FILM_WORKS[i].cover,  box); box.addEventListener('click',()=>mount(box)); });
 $$('#worksGrid .vwrap, #reelGrid .vwrap').forEach(box=>box.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();mount(box);}}));
-$$('#stills .still').forEach((d,i)=>{
-  loadImg($('img',d), STILLS[i].src, d);
-  d.addEventListener('click', ()=>{ const s=$('img',d).getAttribute('src'); if(!s) return;
-    $('#lbxImg').src = s; $('#lbx').classList.add('on'); });
-});
-$('#lbx').addEventListener('click', ()=>$('#lbx').classList.remove('on'));
-
 /* ================== 光标 · 体积光 · 浮尘 ================== */
 const spot=$('#spot'), spotL=$('#spotL'), cur=$('#cur'), curd=$('#curd'), nm=$('#nm'), counter=$('#counter');
 let mx=innerWidth/2, my=innerHeight*.45, sx=mx, sy=my, cx=mx, cy=my;
@@ -784,7 +725,6 @@ else{
   }
   btn.addEventListener('click', ()=>{ en=!en; apply(); });
   addEventListener('keydown', e=>{
-    if(e.key==='Escape') $('#lbx').classList.remove('on');
     if(e.key.toLowerCase()==='l' && !e.metaKey && !e.ctrlKey && !e.altKey &&
        !/input|textarea/i.test(document.activeElement.tagName)){ en=!en; apply(); }
   });
